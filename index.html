@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en-CA">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Website Analytics | Rypl</title>
+  <link rel="icon" type="image/png" href="https://cdn.prod.website-files.com/69cd529085276f182801c132/6afe254e6b85bdd8329c42ed_footer-logo-rypl.png">
+  <link rel="preconnect" href="https://script.google.com">
+  <link rel="preconnect" href="https://script.googleusercontent.com" crossorigin>
+  <link rel="preconnect" href="https://cdn.prod.website-files.com" crossorigin>
+  <link rel="stylesheet" href="styles.css?v=1">
+</head>
+<body>
+  <header class="mast">
+    <div class="wrap">
+      <div class="mast-bar">
+        <img class="mast-logo" src="https://cdn.prod.website-files.com/69cd529085276f182801c132/6afe05e780d8060a62ad25ac_rypl-logo-white.png" alt="Rypl">
+        <div class="mast-actions">
+          <span class="live" id="live" hidden></span>
+          <button class="btn-pill" type="button" id="printBtn">Save as PDF</button>
+        </div>
+      </div>
+      <p class="mast-kicker">Live dashboard</p>
+      <h1 class="mast-title">How ryplworks.com is <span>performing</span></h1>
+      <p class="mast-lede">Visitors, leads, button clicks and LinkedIn results in one place. Every number comes straight from Google Analytics and LinkedIn and refreshes every hour.</p>
+      <dl class="mast-meta" id="meta"></dl>
+    </div>
+  </header>
+
+  <div class="filters" id="filters" hidden>
+    <div class="wrap filters-inner">
+      <span class="filters-label" id="periodLabel">Period</span>
+      <div class="seg" role="group" aria-labelledby="periodLabel" id="rangeSeg"></div>
+      <span class="filters-note" id="compareNote"></span>
+      <nav class="filters-nav" aria-label="Sections">
+        <a href="#overview">Overview</a><a href="#leads">Leads</a><a href="#buttons">Buttons</a><a href="#sources">Sources</a><a href="#pages">Pages</a><a href="#audience">Audience</a><a href="#linkedin">LinkedIn</a>
+      </nav>
+    </div>
+  </div>
+
+  <main id="app" aria-live="polite">
+    <div class="wrap state" id="state">
+      <p class="state-text"><span class="spinner" aria-hidden="true"></span>Loading the latest data</p>
+    </div>
+  </main>
+
+  <footer class="foot">
+    <div class="wrap foot-inner">
+      <img src="https://cdn.prod.website-files.com/69cd529085276f182801c132/6afe254e6b85bdd8329c42ed_footer-logo-rypl.png" alt="" aria-hidden="true">
+      <p>Prepared by Woods for Rypl. Values come directly from Google Analytics and LinkedIn and refresh every hour.</p>
+    </div>
+  </footer>
+
+  <script src="config.js?v=1"></script>
+  <script src="app.js?v=1"></script>
+</body>
+</html>
